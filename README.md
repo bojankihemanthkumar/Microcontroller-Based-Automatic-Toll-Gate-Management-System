@@ -30,11 +30,11 @@ The ultrasonic sensor continuously measures the distance of objects. When a vehi
 - VCC → Arduino 5V
 - GND → Arduino GND
 
-# 💡 Applications
+# Applications
 - Highway Toll Booth Automation
 - Parking Management Systems
 - Residential Gate Automation
 - Industrial Entry Control
 
-# 📈 Outcome
+# Outcome
 The system successfully automates toll gate operations, improves traffic efficiency, and demonstrates real-time embedded system control.
